@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Must-Have Dog Essentials for Grooming and Comfort | Curated Home Finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --text: #2C2520;
+      --muted: #6E6259;
+      --accent: #B86548;
+      --accent-dark: #974E35;
+      --border: #E8E0D5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      padding: 24px 0 18px;
+      text-align: center;
+    }
+    .brand {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--text);
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 6px;
+    }
+    nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    nav a:hover, nav a.active { color: var(--accent); }
+    .disclosure {
+      background: #F3EDE4;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    main { padding: 40px 0 64px; min-height: 60vh; }
+    h1.page-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .intro {
+      font-size: 1.05rem;
+      color: var(--text);
+      max-width: 720px;
+      margin-bottom: 36px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(44, 37, 32, 0.06);
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #F2ECE3;
+    }
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-cat {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .card-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .card-text {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .product-list { display: flex; flex-direction: column; gap: 28px; }
+    .product-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .product-item img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      background: #FFFFFF;
+      border-radius: 6px;
+    }
+    .product-item h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .product-item p {
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-size: 0.96rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer p + p { margin-top: 6px; }
+    @media (max-width: 680px) {
+      .product-item { grid-template-columns: 1fr; }
+      .brand { font-size: 1.6rem; }
+      h1.page-title { font-size: 1.7rem; }
+    }
+    </style>
+</head>
+<body>
+  <div class="disclosure">Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</div>
+  <header>
+    <div class="container">
+      <a href="../index.html" class="brand">Curated Home Finds</a>
+      <p class="tagline">Weekly curated home, decor, and lifestyle picks from Amazon.</p>
+      <nav><a href="../index.html" class="">All</a>
+<a href="../category/beauty.html" class="">Beauty</a>
+<a href="../category/dog-supplies.html" class="active">Dog Supplies</a>
+<a href="../category/home-decor.html" class="">Home Decor</a>
+<a href="../category/home-essentials.html" class="">Home Essentials</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      
+    <div class="meta">Dog Supplies &middot; December 17, 2026</div>
+    <h1 class="page-title">Must-Have Dog Essentials for Grooming and Comfort</h1>
+    <p class="intro">Keeping your canine companion happy involves a balanced blend of pampering care and restful relaxation. From whisper-quiet grooming tools to supportive orthopedic beds, the right essentials make home pet care simple and stress-free. Explore these practical finds designed to keep your dog comfortable, clean, and content.</p>
+    <div class="product-list">
+      
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/31lAuA4wf3L._SL500_.jpg" alt="INVENHO Orthopedic Dog Beds Large Sized" loading="lazy" />
+          <div>
+            <h2>1. INVENHO Orthopedic Dog Beds Large Sized</h2>
+            <p>This large bed features a C-shape chaise design that creates a secure, cozy space for your dog to snuggle up in various positions. Its high-density egg foam evenly distributes weight to soothe pressure points and support aching joints and muscles.</p>
+            <a href="https://www.amazon.com/dp/B0D5B4PCDR?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/4171cJM4Y-L._SL500_.jpg" alt="Neakasa P1 Pro Dog Grooming Vacuum" loading="lazy" />
+          <div>
+            <h2>2. Neakasa P1 Pro Dog Grooming Vacuum</h2>
+            <p>Combining electric clippers, brushes, and cleaning attachments, this 6-in-1 grooming kit captures loose fur directly into a dust cup as you trim. It offers three suction levels up to 9000Pa, allowing you to start low so pets can ease into the process.</p>
+            <a href="https://www.amazon.com/dp/B093KRX2K1?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51PCW7u3PML._SL500_.jpg" alt="oneisall 4 in 1 Dog Grooming Kit with LCD Display" loading="lazy" />
+          <div>
+            <h2>3. oneisall 4 in 1 Dog Grooming Kit with LCD Display</h2>
+            <p>This versatile grooming tool replaces multiple devices with functions for coat trimming, nail grinding, and sensitive paw or ear detailing. Three adjustable speeds reaching up to 7000 RPM let you tailor power levels to delicate spots or thicker fur.</p>
+            <a href="https://www.amazon.com/dp/B0DP2T4NSK?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51jzCKDndHL._SL500_.jpg" alt="oneisall Low Noise Dog Clippers Grooming Kit for Dogs Cats Pets" loading="lazy" />
+          <div>
+            <h2>4. oneisall Low Noise Dog Clippers Grooming Kit for Dogs Cats Pets</h2>
+            <p>Operating below 50 dB, these low-noise clippers help sensitive dogs and cats stay relaxed throughout their trim. The beginner-friendly set includes six guide combs and a fast one-touch start that can even run while charging.</p>
+            <a href="https://www.amazon.com/dp/B01HRSZRXM?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41WZlfpVvgL._SL500_.jpg" alt="Professional 4 in 1 Dog &amp; Cat Grooming Scissors Kit with Safety Round Tips" loading="lazy" />
+          <div>
+            <h2>5. Professional 4 in 1 Dog &amp; Cat Grooming Scissors Kit with Safety Round Tips</h2>
+            <p>Equipped with rounded safety tips, this four-piece scissors and comb set lets you trim your pet&#x27;s coat without the fear of accidental pokes. Built-in silencers between the handles reduce metal contact sounds to maintain a calm trimming environment.</p>
+            <a href="https://www.amazon.com/dp/B0F6V7XX3R?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41AhtOGgMcL._SL500_.jpg" alt="Veken Innovation Award Winner Stainless Steel Cat Water Fountain" loading="lazy" />
+          <div>
+            <h2>6. Veken Innovation Award Winner Stainless Steel Cat Water Fountain</h2>
+            <p>Crafted from premium 304 stainless steel, this pet fountain features top-rack dishwasher-safe water parts for quick, hassle-free cleanup. A large viewing window paired with an optional blue LED light makes monitoring water levels effortless.</p>
+            <a href="https://www.amazon.com/dp/B0FPFZ7XFJ?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41Mb8coNyTL._SL500_.jpg" alt="Sunheir Washable Orthopedic Large Dog Bed with Removable Cover" loading="lazy" />
+          <div>
+            <h2>7. Sunheir Washable Orthopedic Large Dog Bed with Removable Cover</h2>
+            <p>Designed with a plush Sherpa top and a slip-resistant base, this bed offers a warm, secure sleeping surface for large dogs. Its waterproof three-layer cover easily unzips and goes straight into the washing machine for simple cleaning.</p>
+            <a href="https://www.amazon.com/dp/B0BNT3SV9H?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51K2ymYfrpL._SL500_.jpg" alt="VEWO 11L/372oz Large Dog Water Fountain" loading="lazy" />
+          <div>
+            <h2>8. VEWO 11L/372oz Large Dog Water Fountain</h2>
+            <p>Boasting a massive 11-liter capacity with a dual-tank layout, this fountain provides plenty of water for large breeds and multi-pet households. A multi-layer filtration system uses both a replaceable cartridge and sponge to trap fur, debris, and impurities.</p>
+            <a href="https://www.amazon.com/dp/B0GYJDWDKZ?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51GsL7XYrvL._SL500_.jpg" alt="oneisall Dog Grooming Vacuum" loading="lazy" />
+          <div>
+            <h2>9. oneisall Dog Grooming Vacuum</h2>
+            <p>This 7-in-1 grooming kit combines trimming, brushing, and deshedding attachments with built-in suction to capture up to 99% of loose fur. Hair is pulled directly into the vacuum dust box to keep your floors clean throughout the session.</p>
+            <a href="https://www.amazon.com/dp/B0BHYZV3HY?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+    </div>
+    
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <p>Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</p>
+      <p>&copy; Curated Home Finds</p>
+    </div>
+  </footer>
+</body>
+</html>
