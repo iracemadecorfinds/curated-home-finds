@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>9 Chic Home Accents for Every Room | Curated Home Finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --text: #2C2520;
+      --muted: #6E6259;
+      --accent: #B86548;
+      --accent-dark: #974E35;
+      --border: #E8E0D5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      padding: 24px 0 18px;
+      text-align: center;
+    }
+    .brand {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--text);
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 6px;
+    }
+    nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    nav a:hover, nav a.active { color: var(--accent); }
+    .disclosure {
+      background: #F3EDE4;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    main { padding: 40px 0 64px; min-height: 60vh; }
+    h1.page-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .intro {
+      font-size: 1.05rem;
+      color: var(--text);
+      max-width: 720px;
+      margin-bottom: 36px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(44, 37, 32, 0.06);
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #F2ECE3;
+    }
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-cat {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .card-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .card-text {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .product-list { display: flex; flex-direction: column; gap: 28px; }
+    .product-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .product-item img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      background: #FFFFFF;
+      border-radius: 6px;
+    }
+    .product-item h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .product-item p {
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-size: 0.96rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer p + p { margin-top: 6px; }
+    @media (max-width: 680px) {
+      .product-item { grid-template-columns: 1fr; }
+      .brand { font-size: 1.6rem; }
+      h1.page-title { font-size: 1.7rem; }
+    }
+    </style>
+</head>
+<body>
+  <div class="disclosure">Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</div>
+  <header>
+    <div class="container">
+      <a href="../index.html" class="brand">Curated Home Finds</a>
+      <p class="tagline">Weekly curated home, decor, and lifestyle picks from Amazon.</p>
+      <nav><a href="../index.html" class="">All</a>
+<a href="../category/beauty.html" class="">Beauty</a>
+<a href="../category/dog-supplies.html" class="">Dog Supplies</a>
+<a href="../category/electronics.html" class="">Electronics</a>
+<a href="../category/home-decor.html" class="active">Home Decor</a>
+<a href="../category/home-essentials.html" class="">Home Essentials</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      
+    <div class="meta">Home Decor &middot; December 17, 2026</div>
+    <h1 class="page-title">9 Chic Home Accents for Every Room</h1>
+    <p class="intro">Refreshing your living space does not require a major renovation when you have the right decorative touches. From sculptural centerpieces to striking wall accents, small details can instantly elevate the mood of any room. Explore these chic home additions designed to bring balance, style, and warmth to your everyday environment.</p>
+    <div class="product-list">
+      
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/31aC-vSYx+L._SL500_.jpg" alt="zeochyni Elegant Black Taper Candle Holders for Home Decor" loading="lazy" />
+          <div>
+            <h2>1. zeochyni Elegant Black Taper Candle Holders for Home Decor</h2>
+            <p>Crafted from rust-resistant metal, these vintage-style black taper candle holders feature a brushed finish and a weighted base lined with velvet to prevent slipping. They offer a refined silhouette that easily enhances the look of any tabletop or mantel.</p>
+            <a href="https://www.amazon.com/dp/B0D4DK63KV?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41H1zU7ebOL._SL500_.jpg" alt="MAGCOLOR Hand Painted Colorful Woven Glass Crystal Salad &amp; Fruit Bowl Decoration" loading="lazy" />
+          <div>
+            <h2>2. MAGCOLOR Hand Painted Colorful Woven Glass Crystal Salad &amp; Fruit Bowl Decoration</h2>
+            <p>Made from thick, lead-free and non-toxic glass, this colorful woven crystal bowl provides reliable durability for everyday dining. Its vibrant hand-painted finish makes it an attractive centerpiece that also functions as a fruit and salad bowl.</p>
+            <a href="https://www.amazon.com/dp/B0B62RJHM5?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41f7SycOsQL._SL500_.jpg" alt="Pigort 3 Pieces Metal Flowers Wall Art- Rustic Farmhouse Decor Minimalist Decor" loading="lazy" />
+          <div>
+            <h2>3. Pigort 3 Pieces Metal Flowers Wall Art- Rustic Farmhouse Decor Minimalist Decor</h2>
+            <p>This three-piece wall accent set features minimalist black flower silhouettes measuring 6 by 13.7 inches. Constructed from durable metal, it brings a rustic, nature-themed farmhouse element to your living space.</p>
+            <a href="https://www.amazon.com/dp/B0D3V281WP?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41zA5mUYFgL._SL500_.jpg" alt="sxnzequnze 4 Pcs Star Wall Art for Home Decor Living Room Bedroom Office Metal" loading="lazy" />
+          <div>
+            <h2>4. sxnzequnze 4 Pcs Star Wall Art for Home Decor Living Room Bedroom Office Metal</h2>
+            <p>Embodying a mid-century modern aesthetic, this four-piece metal starburst set features a 3D gold finish accented with sparkling details. The set includes two large and two small stars, each equipped with a hanging hook for effortless wall placement.</p>
+            <a href="https://www.amazon.com/dp/B0GMBBN65Y?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41rgkSxulFL._SL500_.jpg" alt="LIYOUYA Metal Cross Wall Decor" loading="lazy" />
+          <div>
+            <h2>5. LIYOUYA Metal Cross Wall Decor</h2>
+            <p>Measuring approximately 35 by 25 centimeters, this metal wall art integrates a cross outline alongside prayer text. Its Christian-inspired design adds a meaningful and decorative focal point to any room&#x27;s atmosphere.</p>
+            <a href="https://www.amazon.com/dp/B0F8VFDG74?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41KPEexJoDL._SL500_.jpg" alt="FESTGLOX Large Decorative Bowl" loading="lazy" />
+          <div>
+            <h2>6. FESTGLOX Large Decorative Bowl</h2>
+            <p>Constructed from dense, scratch-resistant resin, this minimalist white pedestal bowl rests on an eye-catching cross-shaped stand. It provides a durable, easy-to-clean accent for holding items or serving as a standalone decorative piece.</p>
+            <a href="https://www.amazon.com/dp/B0FW4RLNM2?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41o8YHnNVdL._SL500_.jpg" alt="24Pcs Gold Taper Candle Holders" loading="lazy" />
+          <div>
+            <h2>7. 24Pcs Gold Taper Candle Holders</h2>
+            <p>This 24-piece vintage-style set features gold candle holders in three coordinated heights, giving you eight pieces of each size to mix and match. Adding a drop of melted wax to the cup easily locks slightly undersized candles firmly in place.</p>
+            <a href="https://www.amazon.com/dp/B0H771SBTH?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/411z+QqGs0L._SL500_.jpg" alt="Plant Pots Indoor with Drainage" loading="lazy" />
+          <div>
+            <h2>8. Plant Pots Indoor with Drainage</h2>
+            <p>This versatile indoor and outdoor planter collection includes five different sizes ranging from extra small to extra large. It offers a coordinated look for displaying a variety of greenery and flowers throughout your home.</p>
+            <a href="https://www.amazon.com/dp/B0B9NRDVZP?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41f4lxdCqgL._SL500_.jpg" alt="LED Desk Lamp with USB Ports" loading="lazy" />
+          <div>
+            <h2>9. LED Desk Lamp with USB Ports</h2>
+            <p>Featuring a flexible 230-degree arm and a 90-degree base axis, this foldable LED desk lamp conveniently tucks away to save workspace. It offers touch controls with five color modes and three brightness levels to suit tasks from reading to crafting.</p>
+            <a href="https://www.amazon.com/dp/B08923SXXP?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+    </div>
+    
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <p>Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</p>
+      <p>&copy; Curated Home Finds</p>
+    </div>
+  </footer>
+</body>
+</html>
