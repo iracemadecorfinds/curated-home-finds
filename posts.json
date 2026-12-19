@@ -1,5 +1,68 @@
 [
   {
+    "slug": "2026-12-19-9-beauty-picks-worth-a-look",
+    "title": "9 Beauty Picks Worth a Look",
+    "category": "Beauty",
+    "date": "December 19, 2026",
+    "intro": "Looking to refresh your daily beauty rotation with some exciting new finds? From essential skincare protectors to versatile manicure sets and hair accessories, there are plenty of fantastic options to explore. Here are nine standout beauty picks worth checking out for your collection.",
+    "products": [
+      {
+        "title": "JODSONE 36 PCS Gel Nail Polish Set-32 Colors Gel Polish Kit Base Coat Glossy",
+        "description": "This 36-piece gel kit features 32 classic and trendy colors alongside no-wipe base, glossy, matte, and glitter top coats. It delivers a vast palette of versatile shades that work beautifully for every season and daily wear.",
+        "image": "https://m.media-amazon.com/images/I/51M-P1nM7QL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B09KC56289?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Morphe Portrait Mode 5 Piece Makeup Brush Set",
+        "description": "Designed for all experience levels, this five-piece complexion set expertly buffs, blends, presses, and sets makeup. The pro-crafted bristle densities help reduce streaking, product buildup, and uneven blending for a smooth finish.",
+        "image": "https://m.media-amazon.com/images/I/31euIe55bqL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0FF2VG883?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "COSCELIA 25PCS Gel Nail Polish Set Fall Colors Gel Nail Polish Soak Off with",
+        "description": "Equipped with 20 trendy colors, multiple top coats including matte and glitter, a base coat, and a nail file, this comprehensive set has you covered. The handpicked palette features popular shades suited for any season or occasion.",
+        "image": "https://m.media-amazon.com/images/I/51fFpICumLL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0DMNV6S69?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Real Perfection Makeup Brush Set 16 Pcs with 1 Eyebrow Razor Premium Synthetic",
+        "description": "This 16-piece cruelty-free collection provides soft synthetic brushes for applying foundation, eyeshadow, blush, and highlighter, plus an eyebrow razor. Built with aluminum ferrules and wooden handles, they offer comfortable control during application.",
+        "image": "https://m.media-amazon.com/images/I/41JQG3WFEaL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B09BZ4NV2R?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "CeraVe Tinted Sunscreen for Face",
+        "description": "Formulated as a 100% mineral sunscreen with SPF 30, this sheer tinted formula blends seamlessly into various skin tones for a healthy glow. It works across all skin types and can be worn completely on its own or layered under makeup as a primer.",
+        "image": "https://m.media-amazon.com/images/I/4189TCH+aqL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B07YLKXV11?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "OLESILK 100% Mulberry Silk Scrunchies for Women",
+        "description": "Crafted from genuine 100% mulberry silk, these scrunchies help reduce friction and prevent hair damage. The protein-rich fabric works to retain natural moisture, keeping strands soft and shiny throughout the day.",
+        "image": "https://m.media-amazon.com/images/I/41zKyB99NJL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0DFLY968Q?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "6Pcs Silk Hair Ties 100% Pure Mulberry Silk Scrunchies for Women Girls",
+        "description": "Made with pure mulberry silk, this six-piece set includes pairs of black, rose pink, and coffee brown hair ties. The gentle fabric helps minimize friction while the classic neutral tones complement any outfit effortlessly.",
+        "image": "https://m.media-amazon.com/images/I/51hJkdoyKdL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0CSSK91K8?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "BYOMA Sunscreen",
+        "description": "This ultra-lightweight sunscreen provides strong defense against UVA and UVB rays while delivering deep hydration. It is packed with hyaluronic acid to soothe skin and astaxanthin to offer potent antioxidant protection without dryness.",
+        "image": "https://m.media-amazon.com/images/I/31Tv7V7ISqL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0DR9WDR2G?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "ADRIONE Satin Scrunchies for Women & Girls",
+        "description": "Offering an expansive assortment of 60 satin scrunchies across dozens of colors, this set easily coordinates with any wardrobe choice. Each scrunchie is ultra-lightweight and soft, making them comfortable enough to wear even while sleeping.",
+        "image": "https://m.media-amazon.com/images/I/61uh0d4lVlL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0BHQYS16C?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-19-8-home-essentials-picks-worth-a-look",
     "title": "8 Home Essentials Picks Worth a Look",
     "category": "Home Essentials",
