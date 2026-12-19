@@ -1,5 +1,62 @@
 [
   {
+    "slug": "2026-12-19-8-smart-electronics-for-home-desk",
+    "title": "8 Smart Electronics for Home & Desk",
+    "category": "Electronics",
+    "date": "December 19, 2026",
+    "intro": "Upgrading your living space and workstation is easier than ever with the right smart electronics. From intuitive security cameras to streamlined desk peripherals and entertainment gear, these modern devices are designed to keep you connected and productive. Explore our top picks to bring seamless convenience to your home and desk setup.",
+    "products": [
+      {
+        "title": "Tapo 2K Pan Tilt Security Camera for Baby Monitor",
+        "description": "This indoor camera delivers crystal-clear 2K high-definition video so you can easily keep an eye on babies or pets. Its 360-degree horizontal and 114-degree vertical pan-and-tilt range ensures complete, sweeping coverage across any room.",
+        "image": "https://m.media-amazon.com/images/I/410XqWeNXwL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B09Y8C185M?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "60% Wireless Mechanical Gaming Keyboard",
+        "description": "Featuring an ultra-compact 60 percent layout without a numeric keypad or navigation cluster, this keyboard frees up valuable space on your desk. It supports versatile wired and wireless connections across PCs, laptops, tablets, and phones via a 2.4G USB receiver or Bluetooth.",
+        "image": "https://m.media-amazon.com/images/I/41nfl-E-GRL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B09MHL8SMR?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "GNCC 5G Cameras for Home Security Indoor",
+        "description": "With 2K FHD resolution and night vision, this indoor camera lets you check live or recorded video from anywhere via your phone. Its motorized base offers 355-degree horizontal and 90-degree vertical rotation alongside smart motion tracking for people and pets.",
+        "image": "https://m.media-amazon.com/images/I/413OUShNAXL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0FM3TNV76?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Logitech MX Mechanical Wireless Illuminated Keyboard Tactile",
+        "description": "Designed for ergonomic comfort, this full-size keyboard features low-profile keys that support effortless precision. Its tactile quiet mechanical switches deliver satisfying feedback with minimal noise to keep your typing quiet.",
+        "image": "https://m.media-amazon.com/images/I/41FBNsAaL4L._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B09LK1P1RD?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Anona 4K UHD Indoor Camera",
+        "description": "Capture fine details day or night with this camera's stunning 4K UHD resolution and 8x zoom. Built-in AI detection recognizes people, pets, and baby crying, sending immediate alerts straight to your phone.",
+        "image": "https://m.media-amazon.com/images/I/41+Eeg3DndL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0FDX4YGKG?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Kasa 1080p Indoor Pan/Tilt Wired Security Camera",
+        "description": "Stream sharp 1080p Full HD video to your smartphone and take advantage of pan-tilt patrol mode to monitor your room. The camera also provides real-time motion and sound detection alerts up to 30 feet in the dark.",
+        "image": "https://m.media-amazon.com/images/I/31MM0Zw3djL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B08GHX9G5L?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "YGSKK Mini Projector with Wifi and Bluetooth",
+        "description": "Equipped with Wi-Fi 6 technology and Bluetooth 5.3, this mini projector offers speedy and versatile wireless connectivity. It also includes built-in streaming apps like Prime Video, YouTube, and Hulu for direct entertainment without extra equipment.",
+        "image": "https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0F7RR3YC6?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "JBL Clip 5",
+        "description": "This ultra-portable speaker delivers powerful JBL Pro Sound with punchy bass in a compact design. It features a redesigned integrated carabiner with a wider opening, making it easy to hook onto belt loops or backpacks.",
+        "image": "https://m.media-amazon.com/images/I/41jYyKRVqmL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0CTP56C5R?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-19-8-smart-dog-finds-for-playtime-daily-care",
     "title": "8 Smart Dog Finds for Playtime & Daily Care",
     "category": "Dog Supplies",

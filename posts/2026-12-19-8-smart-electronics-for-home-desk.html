@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>8 Smart Electronics for Home &amp; Desk | Curated Home Finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --text: #2C2520;
+      --muted: #6E6259;
+      --accent: #B86548;
+      --accent-dark: #974E35;
+      --border: #E8E0D5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      padding: 24px 0 18px;
+      text-align: center;
+    }
+    .brand {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--text);
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 6px;
+    }
+    nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    nav a:hover, nav a.active { color: var(--accent); }
+    .disclosure {
+      background: #F3EDE4;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    main { padding: 40px 0 64px; min-height: 60vh; }
+    h1.page-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .intro {
+      font-size: 1.05rem;
+      color: var(--text);
+      max-width: 720px;
+      margin-bottom: 36px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(44, 37, 32, 0.06);
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #F2ECE3;
+    }
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-cat {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .card-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .card-text {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .product-list { display: flex; flex-direction: column; gap: 28px; }
+    .product-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .product-item img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      background: #FFFFFF;
+      border-radius: 6px;
+    }
+    .product-item h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .product-item p {
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-size: 0.96rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer p + p { margin-top: 6px; }
+    @media (max-width: 680px) {
+      .product-item { grid-template-columns: 1fr; }
+      .brand { font-size: 1.6rem; }
+      h1.page-title { font-size: 1.7rem; }
+    }
+    </style>
+</head>
+<body>
+  <div class="disclosure">Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</div>
+  <header>
+    <div class="container">
+      <a href="../index.html" class="brand">Curated Home Finds</a>
+      <p class="tagline">Weekly curated home, decor, and lifestyle picks from Amazon.</p>
+      <nav><a href="../index.html" class="">All</a>
+<a href="../category/bathroom.html" class="">Bathroom</a>
+<a href="../category/beauty.html" class="">Beauty</a>
+<a href="../category/dog-supplies.html" class="">Dog Supplies</a>
+<a href="../category/electronics.html" class="active">Electronics</a>
+<a href="../category/home.html" class="">Home</a>
+<a href="../category/home-decor.html" class="">Home Decor</a>
+<a href="../category/home-essentials.html" class="">Home Essentials</a>
+<a href="../category/kids-toys.html" class="">Kids Toys</a>
+<a href="../category/kitchen.html" class="">Kitchen</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      
+    <div class="meta">Electronics &middot; December 19, 2026</div>
+    <h1 class="page-title">8 Smart Electronics for Home &amp; Desk</h1>
+    <p class="intro">Upgrading your living space and workstation is easier than ever with the right smart electronics. From intuitive security cameras to streamlined desk peripherals and entertainment gear, these modern devices are designed to keep you connected and productive. Explore our top picks to bring seamless convenience to your home and desk setup.</p>
+    <div class="product-list">
+      
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/410XqWeNXwL._SL500_.jpg" alt="Tapo 2K Pan Tilt Security Camera for Baby Monitor" loading="lazy" />
+          <div>
+            <h2>1. Tapo 2K Pan Tilt Security Camera for Baby Monitor</h2>
+            <p>This indoor camera delivers crystal-clear 2K high-definition video so you can easily keep an eye on babies or pets. Its 360-degree horizontal and 114-degree vertical pan-and-tilt range ensures complete, sweeping coverage across any room.</p>
+            <a href="https://www.amazon.com/dp/B09Y8C185M?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41nfl-E-GRL._SL500_.jpg" alt="60% Wireless Mechanical Gaming Keyboard" loading="lazy" />
+          <div>
+            <h2>2. 60% Wireless Mechanical Gaming Keyboard</h2>
+            <p>Featuring an ultra-compact 60 percent layout without a numeric keypad or navigation cluster, this keyboard frees up valuable space on your desk. It supports versatile wired and wireless connections across PCs, laptops, tablets, and phones via a 2.4G USB receiver or Bluetooth.</p>
+            <a href="https://www.amazon.com/dp/B09MHL8SMR?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/413OUShNAXL._SL500_.jpg" alt="GNCC 5G Cameras for Home Security Indoor" loading="lazy" />
+          <div>
+            <h2>3. GNCC 5G Cameras for Home Security Indoor</h2>
+            <p>With 2K FHD resolution and night vision, this indoor camera lets you check live or recorded video from anywhere via your phone. Its motorized base offers 355-degree horizontal and 90-degree vertical rotation alongside smart motion tracking for people and pets.</p>
+            <a href="https://www.amazon.com/dp/B0FM3TNV76?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41FBNsAaL4L._SL500_.jpg" alt="Logitech MX Mechanical Wireless Illuminated Keyboard Tactile" loading="lazy" />
+          <div>
+            <h2>4. Logitech MX Mechanical Wireless Illuminated Keyboard Tactile</h2>
+            <p>Designed for ergonomic comfort, this full-size keyboard features low-profile keys that support effortless precision. Its tactile quiet mechanical switches deliver satisfying feedback with minimal noise to keep your typing quiet.</p>
+            <a href="https://www.amazon.com/dp/B09LK1P1RD?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41+Eeg3DndL._SL500_.jpg" alt="Anona 4K UHD Indoor Camera" loading="lazy" />
+          <div>
+            <h2>5. Anona 4K UHD Indoor Camera</h2>
+            <p>Capture fine details day or night with this camera&#x27;s stunning 4K UHD resolution and 8x zoom. Built-in AI detection recognizes people, pets, and baby crying, sending immediate alerts straight to your phone.</p>
+            <a href="https://www.amazon.com/dp/B0FDX4YGKG?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/31MM0Zw3djL._SL500_.jpg" alt="Kasa 1080p Indoor Pan/Tilt Wired Security Camera" loading="lazy" />
+          <div>
+            <h2>6. Kasa 1080p Indoor Pan/Tilt Wired Security Camera</h2>
+            <p>Stream sharp 1080p Full HD video to your smartphone and take advantage of pan-tilt patrol mode to monitor your room. The camera also provides real-time motion and sound detection alerts up to 30 feet in the dark.</p>
+            <a href="https://www.amazon.com/dp/B08GHX9G5L?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/31wBQEenhlL._SL500_.jpg" alt="YGSKK Mini Projector with Wifi and Bluetooth" loading="lazy" />
+          <div>
+            <h2>7. YGSKK Mini Projector with Wifi and Bluetooth</h2>
+            <p>Equipped with Wi-Fi 6 technology and Bluetooth 5.3, this mini projector offers speedy and versatile wireless connectivity. It also includes built-in streaming apps like Prime Video, YouTube, and Hulu for direct entertainment without extra equipment.</p>
+            <a href="https://www.amazon.com/dp/B0F7RR3YC6?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41jYyKRVqmL._SL500_.jpg" alt="JBL Clip 5" loading="lazy" />
+          <div>
+            <h2>8. JBL Clip 5</h2>
+            <p>This ultra-portable speaker delivers powerful JBL Pro Sound with punchy bass in a compact design. It features a redesigned integrated carabiner with a wider opening, making it easy to hook onto belt loops or backpacks.</p>
+            <a href="https://www.amazon.com/dp/B0CTP56C5R?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+    </div>
+    
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <p>Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</p>
+      <p>&copy; Curated Home Finds</p>
+    </div>
+  </footer>
+</body>
+</html>
