@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>9 Beauty Essentials for a Radiant Glow | Curated Home Finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --text: #2C2520;
+      --muted: #6E6259;
+      --accent: #B86548;
+      --accent-dark: #974E35;
+      --border: #E8E0D5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      padding: 24px 0 18px;
+      text-align: center;
+    }
+    .brand {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--text);
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 6px;
+    }
+    nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    nav a:hover, nav a.active { color: var(--accent); }
+    .disclosure {
+      background: #F3EDE4;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    main { padding: 40px 0 64px; min-height: 60vh; }
+    h1.page-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .intro {
+      font-size: 1.05rem;
+      color: var(--text);
+      max-width: 720px;
+      margin-bottom: 36px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(44, 37, 32, 0.06);
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #F2ECE3;
+    }
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-cat {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .card-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .card-text {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .product-list { display: flex; flex-direction: column; gap: 28px; }
+    .product-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .product-item img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      background: #FFFFFF;
+      border-radius: 6px;
+    }
+    .product-item h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .product-item p {
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-size: 0.96rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer p + p { margin-top: 6px; }
+    @media (max-width: 680px) {
+      .product-item { grid-template-columns: 1fr; }
+      .brand { font-size: 1.6rem; }
+      h1.page-title { font-size: 1.7rem; }
+    }
+    </style>
+</head>
+<body>
+  <div class="disclosure">Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</div>
+  <header>
+    <div class="container">
+      <a href="../index.html" class="brand">Curated Home Finds</a>
+      <p class="tagline">Weekly curated home, decor, and lifestyle picks from Amazon.</p>
+      <nav><a href="../index.html" class="">All</a>
+<a href="../category/bathroom.html" class="">Bathroom</a>
+<a href="../category/beauty.html" class="active">Beauty</a>
+<a href="../category/dog-supplies.html" class="">Dog Supplies</a>
+<a href="../category/electronics.html" class="">Electronics</a>
+<a href="../category/home.html" class="">Home</a>
+<a href="../category/home-decor.html" class="">Home Decor</a>
+<a href="../category/home-essentials.html" class="">Home Essentials</a>
+<a href="../category/kids-toys.html" class="">Kids Toys</a>
+<a href="../category/kitchen.html" class="">Kitchen</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      
+    <div class="meta">Beauty &middot; December 20, 2026</div>
+    <h1 class="page-title">9 Beauty Essentials for a Radiant Glow</h1>
+    <p class="intro">Achieving an effortless, radiant glow starts with giving your skin and hair the targeted care they crave. From antioxidant-packed serums and nourishing sunscreens to restorative overnight treatments, the right beauty essentials can completely elevate your daily routine. Explore these must-have picks to enhance your natural luminosity from head to toe.</p>
+    <div class="product-list">
+      
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/31Us-DA-ysL._SL500_.jpg" alt="Mielle Organics Rosemary Mint Hair Oil with Biotin" loading="lazy" />
+          <div>
+            <h2>1. Mielle Organics Rosemary Mint Hair Oil with Biotin</h2>
+            <p>Packed with biotin and a nutrient-rich blend of essential oils including rosemary, mint, and jojoba, this scalp treatment invigorates circulation and addresses dryness across all hair types.</p>
+            <a href="https://www.amazon.com/dp/B07N7PK9QK?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/31ZjHgQM54L._SL500_.jpg" alt="Anua Zero-Cast Moisturizing Sunscreen SPF 50" loading="lazy" />
+          <div>
+            <h2>2. Anua Zero-Cast Moisturizing Sunscreen SPF 50</h2>
+            <p>This Korean SPF 50 face sunscreen protects against UVA and UVB rays while preventing sun-induced dryness. Its low white-cast formula blends seamlessly across skin tones, leaving behind a boost of hydration and a natural glow.</p>
+            <a href="https://www.amazon.com/dp/B0DWSL3ZBQ?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/31j6uvEz-XL._SL500_.jpg" alt="Timeless 20% Vitamin C + E Ferulic Acid Serum" loading="lazy" />
+          <div>
+            <h2>3. Timeless 20% Vitamin C + E Ferulic Acid Serum</h2>
+            <p>Featuring an advanced 20% concentration of vitamin C combined with vitamin E and ferulic acid, this serum supports healthy skin cell turnover. It targets an uneven tone and texture to help promote a visibly brighter complexion.</p>
+            <a href="https://www.amazon.com/dp/B0036BI56G?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/31w849sXAzL._SL500_.jpg" alt="CeraVe AM Daily Facial Moisturizer with SPF 50" loading="lazy" />
+          <div>
+            <h2>4. CeraVe AM Daily Facial Moisturizer with SPF 50</h2>
+            <p>Formulated with micro-fine zinc oxide, hyaluronic acid, and calming niacinamide, this daily lotion delivers broad-spectrum SPF 50 defense. Its MVE technology ensures continuous hydration throughout the day in a lightweight, easily absorbed formula.</p>
+            <a href="https://www.amazon.com/dp/B0CTTDLQF3?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51zqyuToiFL._SL500_.jpg" alt="SeoulCeuticals Korean 20% Vitamin C Serum for Face" loading="lazy" />
+          <div>
+            <h2>5. SeoulCeuticals Korean 20% Vitamin C Serum for Face</h2>
+            <p>Combining 20% vitamin C with ferulic acid and vitamin E, this Korean serum helps soften the look of sun spots and uneven tone. It delivers antioxidant protection while supporting a smoother, firmer-looking appearance.</p>
+            <a href="https://www.amazon.com/dp/B072K1LNNY?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/211R4oZG+0L._SL500_.jpg" alt="Naturium Vitamin C Complex Serum with Hyaluronic Acid" loading="lazy" />
+          <div>
+            <h2>6. Naturium Vitamin C Complex Serum with Hyaluronic Acid</h2>
+            <p>This serum pairs a stabilized vitamin C complex and bioactive fruit blend with sodium hyaluronate to help defend against everyday environmental stressors. It actively hydrates the skin to promote a refreshed, radiant-looking finish.</p>
+            <a href="https://www.amazon.com/dp/B07Y469VXX?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41kkhbRsL5L._SL500_.jpg" alt="medicube Deep Vitamin C Capsule Serum" loading="lazy" />
+          <div>
+            <h2>7. medicube Deep Vitamin C Capsule Serum</h2>
+            <p>Powered by 99% high-purity vitamin C enclosed in melt-in liposome capsules, this concentrated serum revitalizes dull and tired skin. The capsules dissolve on contact to deliver the formula evenly, encouraging an energized and smoother complexion.</p>
+            <a href="https://www.amazon.com/dp/B0FR4QYNK5?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51npmzdp6xL._SL500_.jpg" alt="Makeup Brushes Set" loading="lazy" />
+          <div>
+            <h2>8. Makeup Brushes Set</h2>
+            <p>This comprehensive 21-piece collection features specialized brushes for applying everything from foundation and blush to eyeshadow and powders. It also includes a non-absorbent, latex-free makeup sponge and powder puff to complete your beauty toolkit.</p>
+            <a href="https://www.amazon.com/dp/B0F9VK8HGG?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/31SSnz07BhL._SL500_.jpg" alt="Kerastase Nutritive 8H Magic Night Serum" loading="lazy" />
+          <div>
+            <h2>9. Kerastase Nutritive 8H Magic Night Serum</h2>
+            <p>Infused with plant-based proteins and niacinamide, this leave-in overnight treatment deeply nourishes, detangles, and helps protect strands from pillow friction. It works while you sleep to reduce frizz and leave hair feeling soft and shiny by morning.</p>
+            <a href="https://www.amazon.com/dp/B0BZZJWGPQ?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+    </div>
+    
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <p>Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</p>
+      <p>&copy; Curated Home Finds</p>
+    </div>
+  </footer>
+</body>
+</html>

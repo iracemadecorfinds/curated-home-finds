@@ -1,5 +1,68 @@
 [
   {
+    "slug": "2026-12-20-9-beauty-essentials-for-a-radiant-glow",
+    "title": "9 Beauty Essentials for a Radiant Glow",
+    "category": "Beauty",
+    "date": "December 20, 2026",
+    "intro": "Achieving an effortless, radiant glow starts with giving your skin and hair the targeted care they crave. From antioxidant-packed serums and nourishing sunscreens to restorative overnight treatments, the right beauty essentials can completely elevate your daily routine. Explore these must-have picks to enhance your natural luminosity from head to toe.",
+    "products": [
+      {
+        "title": "Mielle Organics Rosemary Mint Hair Oil with Biotin",
+        "description": "Packed with biotin and a nutrient-rich blend of essential oils including rosemary, mint, and jojoba, this scalp treatment invigorates circulation and addresses dryness across all hair types.",
+        "image": "https://m.media-amazon.com/images/I/31Us-DA-ysL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B07N7PK9QK?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Anua Zero-Cast Moisturizing Sunscreen SPF 50",
+        "description": "This Korean SPF 50 face sunscreen protects against UVA and UVB rays while preventing sun-induced dryness. Its low white-cast formula blends seamlessly across skin tones, leaving behind a boost of hydration and a natural glow.",
+        "image": "https://m.media-amazon.com/images/I/31ZjHgQM54L._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0DWSL3ZBQ?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Timeless 20% Vitamin C + E Ferulic Acid Serum",
+        "description": "Featuring an advanced 20% concentration of vitamin C combined with vitamin E and ferulic acid, this serum supports healthy skin cell turnover. It targets an uneven tone and texture to help promote a visibly brighter complexion.",
+        "image": "https://m.media-amazon.com/images/I/31j6uvEz-XL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0036BI56G?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "CeraVe AM Daily Facial Moisturizer with SPF 50",
+        "description": "Formulated with micro-fine zinc oxide, hyaluronic acid, and calming niacinamide, this daily lotion delivers broad-spectrum SPF 50 defense. Its MVE technology ensures continuous hydration throughout the day in a lightweight, easily absorbed formula.",
+        "image": "https://m.media-amazon.com/images/I/31w849sXAzL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0CTTDLQF3?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "SeoulCeuticals Korean 20% Vitamin C Serum for Face",
+        "description": "Combining 20% vitamin C with ferulic acid and vitamin E, this Korean serum helps soften the look of sun spots and uneven tone. It delivers antioxidant protection while supporting a smoother, firmer-looking appearance.",
+        "image": "https://m.media-amazon.com/images/I/51zqyuToiFL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B072K1LNNY?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Naturium Vitamin C Complex Serum with Hyaluronic Acid",
+        "description": "This serum pairs a stabilized vitamin C complex and bioactive fruit blend with sodium hyaluronate to help defend against everyday environmental stressors. It actively hydrates the skin to promote a refreshed, radiant-looking finish.",
+        "image": "https://m.media-amazon.com/images/I/211R4oZG+0L._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B07Y469VXX?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "medicube Deep Vitamin C Capsule Serum",
+        "description": "Powered by 99% high-purity vitamin C enclosed in melt-in liposome capsules, this concentrated serum revitalizes dull and tired skin. The capsules dissolve on contact to deliver the formula evenly, encouraging an energized and smoother complexion.",
+        "image": "https://m.media-amazon.com/images/I/41kkhbRsL5L._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0FR4QYNK5?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Makeup Brushes Set",
+        "description": "This comprehensive 21-piece collection features specialized brushes for applying everything from foundation and blush to eyeshadow and powders. It also includes a non-absorbent, latex-free makeup sponge and powder puff to complete your beauty toolkit.",
+        "image": "https://m.media-amazon.com/images/I/51npmzdp6xL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0F9VK8HGG?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Kerastase Nutritive 8H Magic Night Serum",
+        "description": "Infused with plant-based proteins and niacinamide, this leave-in overnight treatment deeply nourishes, detangles, and helps protect strands from pillow friction. It works while you sleep to reduce frizz and leave hair feeling soft and shiny by morning.",
+        "image": "https://m.media-amazon.com/images/I/31SSnz07BhL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0BZZJWGPQ?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-20-8-home-essentials-picks-worth-a-look",
     "title": "8 Home Essentials Picks Worth a Look",
     "category": "Home Essentials",
