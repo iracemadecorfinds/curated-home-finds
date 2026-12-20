@@ -1,5 +1,62 @@
 [
   {
+    "slug": "2026-12-20-8-kids-toys-picks-worth-a-look",
+    "title": "8 Kids Toys Picks Worth a Look",
+    "category": "Kids Toys",
+    "date": "December 20, 2026",
+    "intro": "Finding engaging toys that inspire creativity and encourage learning can make playtime truly rewarding for children. We have rounded up an exciting variety of picks, ranging from outdoor climbing structures to imaginative building sets and science kits. Take a look at these standout options to find the perfect addition to your child's play routine.",
+    "products": [
+      {
+        "title": "SHAREHB Vintage Swing Clock Building Blocks Set with Working Pendulum",
+        "description": "This retro-inspired building set allows builders to create a functional clock complete with a rotating face and a swinging pendulum. It provides an engaging mechanical challenge that demonstrates principles of physics through hands-on construction.",
+        "image": "https://m.media-amazon.com/images/I/51yubyTFjqL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0FWCJ74XJ?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Backyard Discovery Buckley Hill Cedar Wood Swing Set with Wave Slide",
+        "description": "Designed as a starter playset for young children, this cedar wood structure features an elevated play deck covered by a colorful canopy roof with mesh panels. Kids can enjoy shaded outdoor exploration along with active fun on the wave slide.",
+        "image": "https://m.media-amazon.com/images/I/41p5ZIAVSDL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B07ZZKCV56?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Nuby Wacky Waterworks Pipes 10-Piece Set Bath Toy",
+        "description": "Turn wash time into an interactive adventure with this colorful ten-piece pipe toy set. It encourages imaginative play while helping little ones strengthen their hand-eye coordination and cognitive development.",
+        "image": "https://m.media-amazon.com/images/I/41vgtaZxYOL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B09NYLLK3C?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Mruikeny 100PCS Magnetic Tiles Kids Toys",
+        "description": "With 100 sturdy magnetic pieces and an included idea booklet, this STEM set lets kids engineer castles, rockets, vehicles, and animals. The easy-to-connect tiles are also fully compatible with other standard magnetic building sets for expanded creativity.",
+        "image": "https://m.media-amazon.com/images/I/51dTQfI2DdL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0D9GGRBGG?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "National Geographic Magic Chemistry Set with 10 Tricks for Kids Ages 8-12",
+        "description": "Packed with ten science experiments, this kit allows kids to perform fun demonstrations like floating coins and creating instant snow. Children can dress the part with the included magic wand and white gloves to present their scientific discoveries as magic tricks.",
+        "image": "https://m.media-amazon.com/images/I/51ApZaAC7PL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B085WF9CHH?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "VTech Write and Learn Creative Center",
+        "description": "This magnetic drawing board provides animated demonstrations that teach children the proper stroke order for uppercase and lowercase letters. It delivers a guided, mess-free way for early learners to practice both writing and drawing.",
+        "image": "https://m.media-amazon.com/images/I/41PLm5kGuVL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B00XUZH4LK?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "NYEEKOY 9 in 1 Toddler Playground and Outdoor Playset for Toddlers 1-3",
+        "description": "Featuring an extended slide, basketball hoop, telescope, climbing zone, and ring-toss game, this dynamic structure delivers an all-in-one activity hub. It is tailored for toddlers to enjoy active, multi-sensory movement as they grow.",
+        "image": "https://m.media-amazon.com/images/I/41w-uD9+ySL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0CJ91DJS8?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Joyreal Pink Wooden Noah's Ark Toy for 1 Year Old Baby Girl Baptism Gifts",
+        "description": "This wooden set features an ark, Noah and Naamah figures, and eight matching pairs of animals, including lions, zebras, and elephants. It offers a hands-on approach for parents and toddlers to explore the classic biblical story together.",
+        "image": "https://m.media-amazon.com/images/I/41tbrvQxq-L._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0GCYH2DBZ?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-19-9-beauty-picks-worth-a-look",
     "title": "9 Beauty Picks Worth a Look",
     "category": "Beauty",

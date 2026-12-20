@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>8 Kids Toys Picks Worth a Look | Curated Home Finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --text: #2C2520;
+      --muted: #6E6259;
+      --accent: #B86548;
+      --accent-dark: #974E35;
+      --border: #E8E0D5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      padding: 24px 0 18px;
+      text-align: center;
+    }
+    .brand {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--text);
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 6px;
+    }
+    nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    nav a:hover, nav a.active { color: var(--accent); }
+    .disclosure {
+      background: #F3EDE4;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    main { padding: 40px 0 64px; min-height: 60vh; }
+    h1.page-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .intro {
+      font-size: 1.05rem;
+      color: var(--text);
+      max-width: 720px;
+      margin-bottom: 36px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(44, 37, 32, 0.06);
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #F2ECE3;
+    }
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-cat {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .card-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .card-text {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .product-list { display: flex; flex-direction: column; gap: 28px; }
+    .product-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .product-item img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      background: #FFFFFF;
+      border-radius: 6px;
+    }
+    .product-item h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .product-item p {
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-size: 0.96rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer p + p { margin-top: 6px; }
+    @media (max-width: 680px) {
+      .product-item { grid-template-columns: 1fr; }
+      .brand { font-size: 1.6rem; }
+      h1.page-title { font-size: 1.7rem; }
+    }
+    </style>
+</head>
+<body>
+  <div class="disclosure">Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</div>
+  <header>
+    <div class="container">
+      <a href="../index.html" class="brand">Curated Home Finds</a>
+      <p class="tagline">Weekly curated home, decor, and lifestyle picks from Amazon.</p>
+      <nav><a href="../index.html" class="">All</a>
+<a href="../category/bathroom.html" class="">Bathroom</a>
+<a href="../category/beauty.html" class="">Beauty</a>
+<a href="../category/dog-supplies.html" class="">Dog Supplies</a>
+<a href="../category/electronics.html" class="">Electronics</a>
+<a href="../category/home.html" class="">Home</a>
+<a href="../category/home-decor.html" class="">Home Decor</a>
+<a href="../category/home-essentials.html" class="">Home Essentials</a>
+<a href="../category/kids-toys.html" class="active">Kids Toys</a>
+<a href="../category/kitchen.html" class="">Kitchen</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      
+    <div class="meta">Kids Toys &middot; December 20, 2026</div>
+    <h1 class="page-title">8 Kids Toys Picks Worth a Look</h1>
+    <p class="intro">Finding engaging toys that inspire creativity and encourage learning can make playtime truly rewarding for children. We have rounded up an exciting variety of picks, ranging from outdoor climbing structures to imaginative building sets and science kits. Take a look at these standout options to find the perfect addition to your child&#x27;s play routine.</p>
+    <div class="product-list">
+      
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51yubyTFjqL._SL500_.jpg" alt="SHAREHB Vintage Swing Clock Building Blocks Set with Working Pendulum" loading="lazy" />
+          <div>
+            <h2>1. SHAREHB Vintage Swing Clock Building Blocks Set with Working Pendulum</h2>
+            <p>This retro-inspired building set allows builders to create a functional clock complete with a rotating face and a swinging pendulum. It provides an engaging mechanical challenge that demonstrates principles of physics through hands-on construction.</p>
+            <a href="https://www.amazon.com/dp/B0FWCJ74XJ?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41p5ZIAVSDL._SL500_.jpg" alt="Backyard Discovery Buckley Hill Cedar Wood Swing Set with Wave Slide" loading="lazy" />
+          <div>
+            <h2>2. Backyard Discovery Buckley Hill Cedar Wood Swing Set with Wave Slide</h2>
+            <p>Designed as a starter playset for young children, this cedar wood structure features an elevated play deck covered by a colorful canopy roof with mesh panels. Kids can enjoy shaded outdoor exploration along with active fun on the wave slide.</p>
+            <a href="https://www.amazon.com/dp/B07ZZKCV56?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41vgtaZxYOL._SL500_.jpg" alt="Nuby Wacky Waterworks Pipes 10-Piece Set Bath Toy" loading="lazy" />
+          <div>
+            <h2>3. Nuby Wacky Waterworks Pipes 10-Piece Set Bath Toy</h2>
+            <p>Turn wash time into an interactive adventure with this colorful ten-piece pipe toy set. It encourages imaginative play while helping little ones strengthen their hand-eye coordination and cognitive development.</p>
+            <a href="https://www.amazon.com/dp/B09NYLLK3C?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51dTQfI2DdL._SL500_.jpg" alt="Mruikeny 100PCS Magnetic Tiles Kids Toys" loading="lazy" />
+          <div>
+            <h2>4. Mruikeny 100PCS Magnetic Tiles Kids Toys</h2>
+            <p>With 100 sturdy magnetic pieces and an included idea booklet, this STEM set lets kids engineer castles, rockets, vehicles, and animals. The easy-to-connect tiles are also fully compatible with other standard magnetic building sets for expanded creativity.</p>
+            <a href="https://www.amazon.com/dp/B0D9GGRBGG?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51ApZaAC7PL._SL500_.jpg" alt="National Geographic Magic Chemistry Set with 10 Tricks for Kids Ages 8-12" loading="lazy" />
+          <div>
+            <h2>5. National Geographic Magic Chemistry Set with 10 Tricks for Kids Ages 8-12</h2>
+            <p>Packed with ten science experiments, this kit allows kids to perform fun demonstrations like floating coins and creating instant snow. Children can dress the part with the included magic wand and white gloves to present their scientific discoveries as magic tricks.</p>
+            <a href="https://www.amazon.com/dp/B085WF9CHH?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41PLm5kGuVL._SL500_.jpg" alt="VTech Write and Learn Creative Center" loading="lazy" />
+          <div>
+            <h2>6. VTech Write and Learn Creative Center</h2>
+            <p>This magnetic drawing board provides animated demonstrations that teach children the proper stroke order for uppercase and lowercase letters. It delivers a guided, mess-free way for early learners to practice both writing and drawing.</p>
+            <a href="https://www.amazon.com/dp/B00XUZH4LK?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41w-uD9+ySL._SL500_.jpg" alt="NYEEKOY 9 in 1 Toddler Playground and Outdoor Playset for Toddlers 1-3" loading="lazy" />
+          <div>
+            <h2>7. NYEEKOY 9 in 1 Toddler Playground and Outdoor Playset for Toddlers 1-3</h2>
+            <p>Featuring an extended slide, basketball hoop, telescope, climbing zone, and ring-toss game, this dynamic structure delivers an all-in-one activity hub. It is tailored for toddlers to enjoy active, multi-sensory movement as they grow.</p>
+            <a href="https://www.amazon.com/dp/B0CJ91DJS8?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41tbrvQxq-L._SL500_.jpg" alt="Joyreal Pink Wooden Noah&#x27;s Ark Toy for 1 Year Old Baby Girl Baptism Gifts" loading="lazy" />
+          <div>
+            <h2>8. Joyreal Pink Wooden Noah&#x27;s Ark Toy for 1 Year Old Baby Girl Baptism Gifts</h2>
+            <p>This wooden set features an ark, Noah and Naamah figures, and eight matching pairs of animals, including lions, zebras, and elephants. It offers a hands-on approach for parents and toddlers to explore the classic biblical story together.</p>
+            <a href="https://www.amazon.com/dp/B0GCYH2DBZ?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+    </div>
+    
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <p>Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</p>
+      <p>&copy; Curated Home Finds</p>
+    </div>
+  </footer>
+</body>
+</html>
