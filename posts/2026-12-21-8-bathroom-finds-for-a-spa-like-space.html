@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>8 Bathroom Finds for a Spa-Like Space | Curated Home Finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --text: #2C2520;
+      --muted: #6E6259;
+      --accent: #B86548;
+      --accent-dark: #974E35;
+      --border: #E8E0D5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      padding: 24px 0 18px;
+      text-align: center;
+    }
+    .brand {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--text);
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 6px;
+    }
+    nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    nav a:hover, nav a.active { color: var(--accent); }
+    .disclosure {
+      background: #F3EDE4;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    main { padding: 40px 0 64px; min-height: 60vh; }
+    h1.page-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .intro {
+      font-size: 1.05rem;
+      color: var(--text);
+      max-width: 720px;
+      margin-bottom: 36px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(44, 37, 32, 0.06);
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #F2ECE3;
+    }
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-cat {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .card-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .card-text {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .product-list { display: flex; flex-direction: column; gap: 28px; }
+    .product-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .product-item img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      background: #FFFFFF;
+      border-radius: 6px;
+    }
+    .product-item h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .product-item p {
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-size: 0.96rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer p + p { margin-top: 6px; }
+    @media (max-width: 680px) {
+      .product-item { grid-template-columns: 1fr; }
+      .brand { font-size: 1.6rem; }
+      h1.page-title { font-size: 1.7rem; }
+    }
+    </style>
+</head>
+<body>
+  <div class="disclosure">Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</div>
+  <header>
+    <div class="container">
+      <a href="../index.html" class="brand">Curated Home Finds</a>
+      <p class="tagline">Weekly curated home, decor, and lifestyle picks from Amazon.</p>
+      <nav><a href="../index.html" class="">All</a>
+<a href="../category/bathroom.html" class="active">Bathroom</a>
+<a href="../category/beauty.html" class="">Beauty</a>
+<a href="../category/dog-supplies.html" class="">Dog Supplies</a>
+<a href="../category/electronics.html" class="">Electronics</a>
+<a href="../category/home.html" class="">Home</a>
+<a href="../category/home-decor.html" class="">Home Decor</a>
+<a href="../category/home-essentials.html" class="">Home Essentials</a>
+<a href="../category/kids-toys.html" class="">Kids Toys</a>
+<a href="../category/kitchen.html" class="">Kitchen</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      
+    <div class="meta">Bathroom &middot; December 21, 2026</div>
+    <h1 class="page-title">8 Bathroom Finds for a Spa-Like Space</h1>
+    <p class="intro">Transforming your bathroom into a tranquil, spa-like retreat doesn&#x27;t have to require a full home renovation. With the right mix of soft textiles, natural storage accents, and modern touches, you can easily create a relaxing sanctuary at home. Explore these practical finds to instantly elevate your daily self-care routine.</p>
+    <div class="product-list">
+      
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41SviFmyvVL._SL500_.jpg" alt="Elepude Bamboo Bathroom Shelf" loading="lazy" />
+          <div>
+            <h2>1. Elepude Bamboo Bathroom Shelf</h2>
+            <p>Crafted from 100% natural bamboo with a smooth lacquer finish, this three-tier shelf offers a durable and eco-friendly storage solution. Its rounded edges and sleek surfaces ensure it is simple to clean and maintain for years to come.</p>
+            <a href="https://www.amazon.com/dp/B09VP7WC82?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51m+nQylzUL._SL500_.jpg" alt="Tens Towels 8 Piece Towel Set" loading="lazy" />
+          <div>
+            <h2>2. Tens Towels 8 Piece Towel Set</h2>
+            <p>This lightweight eight-piece towel set includes two extra-large bath towels, two hand towels, and four washcloths. The reduced thickness allows for quick, energy-efficient drying while making each piece effortless to carry.</p>
+            <a href="https://www.amazon.com/dp/B08LBKXYWF?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51ZHOLlG3jL._SL500_.jpg" alt="Gifts for Women Who Have Everything Christmas Spa Gift Basket Gifts for Mom" loading="lazy" />
+          <div>
+            <h2>3. Gifts for Women Who Have Everything Christmas Spa Gift Basket Gifts for Mom</h2>
+            <p>Packed with 120 grams of lavender-infused Epsom bath salts per jar, this set provides a deeply relaxing bath experience. The formula is enriched with organic elements, essential oils, vitamin E, jojoba oil, and shea butter for nourishing care.</p>
+            <a href="https://www.amazon.com/dp/B09DSGTL65?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51sTjKb1hsL._SL500_.jpg" alt="LANE LINEN Bath Towel Set 100% Cotton 18 Piece Soft Absorbent" loading="lazy" />
+          <div>
+            <h2>4. LANE LINEN Bath Towel Set 100% Cotton 18 Piece Soft Absorbent</h2>
+            <p>Woven from 100% zero-twist cotton, this comprehensive 18-piece set offers exceptional softness and absorbency for everyday use. It includes six bath towels, six hand towels, and six washcloths to fully stock your bathroom space.</p>
+            <a href="https://www.amazon.com/dp/B09FZT5BYV?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41O34nJQUqL._SL500_.jpg" alt="Boperzi Toothbrush and Toothpaste Holder Drainage for Bathroom Countertop with" loading="lazy" />
+          <div>
+            <h2>5. Boperzi Toothbrush and Toothpaste Holder Drainage for Bathroom Countertop with</h2>
+            <p>Constructed with durable, BPA-free materials, this ventilated caddy features six storage slots and an adjustable divider to keep toothbrushes and counter essentials neatly sorted. Its rust-proof structure is designed to hold items of various sizes while maintaining good airflow.</p>
+            <a href="https://www.amazon.com/dp/B09TVMB6DM?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/21QkCXtPF8L._SL500_.jpg" alt="simplehuman Liquid Sensor Pump" loading="lazy" />
+          <div>
+            <h2>6. simplehuman Liquid Sensor Pump</h2>
+            <p>Featuring a fast motion sensor, this touchless pump dispenses soap cleanly without transferring germs. You can adjust the soap volume simply by moving your hand closer for a smaller amount or farther away for more.</p>
+            <a href="https://www.amazon.com/dp/B0CVNGWWX6?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51HOcKs2GhL._SL500_.jpg" alt="Woonnuk Bathroom Counter Organizer and Storage" loading="lazy" />
+          <div>
+            <h2>7. Woonnuk Bathroom Counter Organizer and Storage</h2>
+            <p>With a tiered layout offering seven distinct compartments, this countertop caddy easily organizes accessories and electric toothbrushes of varying heights. It also showcases an exquisite wood-grain finish to complement your home decor.</p>
+            <a href="https://www.amazon.com/dp/B0H7S175PY?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41Z4MKj93iL._SL500_.jpg" alt="RRX Bathroom Shelf Storage Organizer" loading="lazy" />
+          <div>
+            <h2>8. RRX Bathroom Shelf Storage Organizer</h2>
+            <p>Designed for over-the-toilet storage, this three-tier unit features five height-adjustment holes so you can customize the bamboo shelf placement. It also includes two side hooks that are ideal for hanging bath sponges, lightweight robes, and accessories.</p>
+            <a href="https://www.amazon.com/dp/B0DD6Z1D6M?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+    </div>
+    
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <p>Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</p>
+      <p>&copy; Curated Home Finds</p>
+    </div>
+  </footer>
+</body>
+</html>
