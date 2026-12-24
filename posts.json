@@ -1,5 +1,68 @@
 [
   {
+    "slug": "2026-12-24-beauty-finds-under-30",
+    "title": "Beauty Finds Under $30",
+    "category": "Beauty",
+    "date": "December 24, 2026",
+    "intro": "A curated list of 9 beauty finds worth checking out on Amazon right now.",
+    "products": [
+      {
+        "title": "Milani Setting Spray + Primer",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/31OmZV0BCrL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B01N9KIKZA?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Maskiss 24k Gold Under Eye Patches",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/51QkLnZm6mL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0BDD7D34M?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "PHOENIXY 24 PCS Gel Nail Polish Set",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/51kINJh742L._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0CSPMPLZY?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "The Ordinary Natural Moisturizing Factors + Hyaluronic Acid",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/31A7oslGNnL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0711DTHY2?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "NYX PROFESSIONAL MAKEUP Bare With Me Multitasking Face Primer & Makeup Setting",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/31F3ziqlb2L._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B07SB2LG6S?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "laxizar 8 Pcs Hair Clips Claw Clips 3 Inch Hair Accessories for Women",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/51bERHzt0oS._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B093CZGWVF?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Beetles 32 Colors Winter Gel Polish",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/51afqxWXjuL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0D2MG495V?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "grace & stella Award Winning Eye Patches for Puffy Eyes",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/414mXlYmokL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0C4G1YZY4?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "MAREE Hair Oil Serum for Frizzy Hair –Smoothing Oil for Gloss & Styling",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/41BDnFFnJoL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0FGXG294L?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-24-9-neutral-home-decor-finds-for-a-cozy-space",
     "title": "9 Neutral Home Decor Finds for a Cozy Space",
     "category": "Home Decor",
