@@ -1,5 +1,62 @@
 [
   {
+    "slug": "2026-12-25-8-bathroom-picks-worth-a-look",
+    "title": "8 Bathroom Picks Worth a Look",
+    "category": "Bathroom",
+    "date": "December 25, 2026",
+    "intro": "Giving your bathroom a quick refresh is easy with smart storage solutions and relaxing self-care essentials. Whether you need to tidy up your counters or upgrade your bath-time routine, the right organizers and accents can make a big difference. Here are eight practical bathroom finds worth checking out for your home.",
+    "products": [
+      {
+        "title": "AmazerBath Bamboo Bathroom Shelf",
+        "description": "Crafted from smooth, waterproof bamboo, this shelf provides a sturdy, rust-resistant alternative to metal storage. It features a completely tool-free setup, allowing you to assemble it quickly without any screws.",
+        "image": "https://m.media-amazon.com/images/I/41v0LVtgNpL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0CPLT3MGW?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "ROYAL CRAFT WOOD Premium Foldable Bathtub Tray Caddy",
+        "description": "This expandable bathtub caddy adjusts to span across your tub without any complicated measuring, creating an instant at-home spa station. Its versatile design gives you a convenient surface to keep all your favorite bath accessories within reach.",
+        "image": "https://m.media-amazon.com/images/I/41VGERNDtYL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0DJDQ7P4C?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Joqixon Upgraded Extended Length Shower Organizer with Hooks",
+        "description": "Engineered with an adjustable extension, this shower organizer fits around your shower head without blocking the water flow. It features two deep storage baskets capable of holding tall bottles, along with built-in holders for soap and razors.",
+        "image": "https://m.media-amazon.com/images/I/41O7niFmbWL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0B914ZFCY?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "SONGMICS Bamboo Bathroom Shelf",
+        "description": "Featuring a water-resistant lacquer finish, this three-tier bamboo shelf can support up to 35 pounds per tier. It provides reliable, durable vertical storage for your shampoos, shower gels, and extra toiletries.",
+        "image": "https://m.media-amazon.com/images/I/415WGsRYgBL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0149STQDK?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Christmas Countdown Advent Calendar 2026 Bath Bombs for Kids",
+        "description": "Designed for holiday bath routines, this countdown set features 24 colorful, fizzing bath bombs that each hide a surprise animal toy inside. Please note that it contains small parts and is not suitable for children under three years old.",
+        "image": "https://m.media-amazon.com/images/I/51yKXDiNkmL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0FDF7DW2T?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "HOOBRO Bamboo Storage Shelf",
+        "description": "With four solid bamboo levels, this standing shelf supports up to 22 pounds on each tier without warping or deforming. Its multi-functional structure works well for organizing bathroom necessities, plants, or kitchen dry goods.",
+        "image": "https://m.media-amazon.com/images/I/41pwmEDhMUL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0HD6CWNCL?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "4 Pack Acrylic Qtip Holder Dispenser for Cotton Swabs",
+        "description": "This set includes four clear acrylic canisters—two 12-ounce and two 10-ounce jars—topped with sleek black lids. It also comes with eight pre-printed labels to neatly store cotton swabs, balls, pads, and floss picks.",
+        "image": "https://m.media-amazon.com/images/I/51WWK3GQVVL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0FX4B5YNQ?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Lavender Spa Gifts Set",
+        "description": "Infused with a calming lavender aroma, this self-care set includes bath salts, body scrub, bath oil, a soy candle, soap, and hand balm. It provides a complete soothing collection intended to help you relax and unwind.",
+        "image": "https://m.media-amazon.com/images/I/51A7Ii6l1YL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0C2H2634L?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-25-home-finds-under-20",
     "title": "Home Finds Under $20",
     "category": "Home",
