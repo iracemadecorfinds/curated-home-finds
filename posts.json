@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-25-home-finds-under-20",
+    "title": "Home Finds Under $20",
+    "category": "Home",
+    "date": "December 25, 2026",
+    "intro": "A curated list of 5 home finds worth checking out on Amazon right now.",
+    "products": [
+      {
+        "title": "StorBin 3 Drawers Makeup Organizer",
+        "description": "A practical home pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/51PIjocIvNL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0DJ8BKK8V?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "YOUDENOVA Hanging Closet Organizer and Storage",
+        "description": "A practical home pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/312P+SafvBL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B07SYPLVTG?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Christmas Self Care Gifts For Women Relaxation Spa Gift Bath Sets For Women",
+        "description": "A practical home pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/51bITMxFjOL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0HJFYTSXP?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Warmbuy 12 Pcs DIY Metal Bath Bomb Molds",
+        "description": "A practical home pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/41jnsP0izNL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B01N99D06U?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "MAX Houser 6 Tier Hanging Closet Organizer with 2 Sturdy Hooks",
+        "description": "A practical home pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/41fEcPZDP8L._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B07FX8RZJZ?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-25-9-kitchen-picks-worth-a-look",
     "title": "9 Kitchen Picks Worth a Look",
     "category": "Kitchen",
