@@ -1,5 +1,62 @@
 [
   {
+    "slug": "2026-12-26-8-beauty-picks-worth-a-look",
+    "title": "8 Beauty Picks Worth a Look",
+    "category": "Beauty",
+    "date": "December 26, 2026",
+    "intro": "A curated list of 8 beauty finds worth checking out on Amazon right now.",
+    "products": [
+      {
+        "title": "Tree Hut Body Scrub",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/41ATmygdURL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0FXBKW3FF?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Tree Hut Moroccan Rose Body Scrub",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/41L9+XhPRAL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B01CGRN8IU?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Tree Hut Tropical Mango Body Scrub",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/41Mv7pLiLAL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B007DGRT3K?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Revlon ColorStay Longwear Lip Liner",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/21I88njH6IL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B01LTI19EM?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Tree Hut Coco Colada Body Scrub",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/41PrDsDnSpL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B07PR467S5?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Charlotte Tilbury Airbrush Flawless Setting Spray",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/31F9GC+f0TL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B08FF44TTY?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "L'Oreal Paris Infallible XL 3-Second Setting Spray Mist",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/31zu7eOCB7L._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0FRV2SGGL?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Dove Vanilla Shea Exfoliating Body Scrub 15 oz",
+        "description": "A practical beauty pick. Tap below to see details and reviews on Amazon.",
+        "image": "https://m.media-amazon.com/images/I/61-VF2mpe7L._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0DNTZMKPR?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-26-8-home-essentials-picks-worth-a-look",
     "title": "8 Home Essentials Picks Worth a Look",
     "category": "Home Essentials",
