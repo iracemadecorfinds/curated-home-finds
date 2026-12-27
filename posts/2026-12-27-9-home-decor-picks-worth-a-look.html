@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>9 Home Decor Picks Worth a Look | Curated Home Finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --text: #2C2520;
+      --muted: #6E6259;
+      --accent: #B86548;
+      --accent-dark: #974E35;
+      --border: #E8E0D5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      padding: 24px 0 18px;
+      text-align: center;
+    }
+    .brand {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--text);
+    }
+    .tagline {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 6px;
+    }
+    nav {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    nav a:hover, nav a.active { color: var(--accent); }
+    .disclosure {
+      background: #F3EDE4;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    main { padding: 40px 0 64px; min-height: 60vh; }
+    h1.page-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .intro {
+      font-size: 1.05rem;
+      color: var(--text);
+      max-width: 720px;
+      margin-bottom: 36px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(44, 37, 32, 0.06);
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      background: #F2ECE3;
+    }
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-cat {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .card-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .card-text {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-align: center;
+      padding: 10px 16px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--accent-dark); }
+    .product-list { display: flex; flex-direction: column; gap: 28px; }
+    .product-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .product-item img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      background: #FFFFFF;
+      border-radius: 6px;
+    }
+    .product-item h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+    .product-item p {
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-size: 0.96rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    footer p + p { margin-top: 6px; }
+    @media (max-width: 680px) {
+      .product-item { grid-template-columns: 1fr; }
+      .brand { font-size: 1.6rem; }
+      h1.page-title { font-size: 1.7rem; }
+    }
+    </style>
+</head>
+<body>
+  <div class="disclosure">Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</div>
+  <header>
+    <div class="container">
+      <a href="../index.html" class="brand">Curated Home Finds</a>
+      <p class="tagline">Weekly curated home, decor, and lifestyle picks from Amazon.</p>
+      <nav><a href="../index.html" class="">All</a>
+<a href="../category/bathroom.html" class="">Bathroom</a>
+<a href="../category/beauty.html" class="">Beauty</a>
+<a href="../category/dog-supplies.html" class="">Dog Supplies</a>
+<a href="../category/electronics.html" class="">Electronics</a>
+<a href="../category/home.html" class="">Home</a>
+<a href="../category/home-decor.html" class="active">Home Decor</a>
+<a href="../category/home-essentials.html" class="">Home Essentials</a>
+<a href="../category/kids-toys.html" class="">Kids Toys</a>
+<a href="../category/kitchen.html" class="">Kitchen</a></nav>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      
+    <div class="meta">Home Decor &middot; December 27, 2026</div>
+    <h1 class="page-title">9 Home Decor Picks Worth a Look</h1>
+    <p class="intro">Giving your living space a quick refresh is easy with the right decorative accents. From lifelike greenery to elegant tabletop statements, thoughtful details can instantly elevate any room. Explore these stylish home decor selections to inspire your next interior update.</p>
+    <div class="product-list">
+      
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51XCTnWMBiL._SL500_.jpg" alt="Saro Lifestyle Poly and Linen Blend Hemstitched Table Runner with Hemstitch" loading="lazy" />
+          <div>
+            <h2>1. Saro Lifestyle Poly and Linen Blend Hemstitched Table Runner with Hemstitch</h2>
+            <p>Measuring 16 by 72 inches, this oblong table runner features a clean solid design framed by a classic hemstitch border. It offers a tailored, timeless accent suitable for dining tables and consoles.</p>
+            <a href="https://www.amazon.com/dp/B005JTGGU0?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51-VeCm4WoL._SL500_.jpg" alt="QUBITFUL Faux Pampas Grass" loading="lazy" />
+          <div>
+            <h2>2. QUBITFUL Faux Pampas Grass</h2>
+            <p>This set includes nine 37-inch faux pampas grass stems with generous 23-inch feathery plumes. Made of silk, they provide an airy, textured look without shedding or requiring any maintenance.</p>
+            <a href="https://www.amazon.com/dp/B0BPS3Z7BQ?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51eHOI65fIL._SL500_.jpg" alt="LYRWI 38pcs Eucalyptus Stems Artificial Eucalyptus Leaves Fake Greenery" loading="lazy" />
+          <div>
+            <h2>3. LYRWI 38pcs Eucalyptus Stems Artificial Eucalyptus Leaves Fake Greenery</h2>
+            <p>With 38 stems measuring approximately 14.5 inches each, this set delivers lush faux greenery to your arrangements. Each stem contains 24 leaves ranging in size to recreate the natural appearance of eucalyptus branches.</p>
+            <a href="https://www.amazon.com/dp/B0F1Y5V6X1?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41amo7vVQeL._SL500_.jpg" alt="Quoowiit Gold Decor Thinker Statue Decor Book Shelf Decor" loading="lazy" />
+          <div>
+            <h2>4. Quoowiit Gold Decor Thinker Statue Decor Book Shelf Decor</h2>
+            <p>Crafted from smooth resin with a gold finish, this trio features abstract figures posed in relaxing, reading, and thinking postures. They provide an artistic and peaceful touch to bookshelves or display cabinets.</p>
+            <a href="https://www.amazon.com/dp/B0CJC2KSPC?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51eGa2LRDyL._SL500_.jpg" alt="Beautiful Decorative Books" loading="lazy" />
+          <div>
+            <h2>5. Beautiful Decorative Books</h2>
+            <p>Designed in a bold palette of gold and black, these realistic decorative books instantly bring a sophisticated feel to your space. They serve as an effortless styling element for coffee tables, desks, and shelves.</p>
+            <a href="https://www.amazon.com/dp/B0GTQXWCPN?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51Kf9FfDjZL._SL500_.jpg" alt="ZICOTO Beautiful Decorative Books Set of 2 for Your Coffee Table &amp; Shelf" loading="lazy" />
+          <div>
+            <h2>6. ZICOTO Beautiful Decorative Books Set of 2 for Your Coffee Table &amp; Shelf</h2>
+            <p>Featuring a calming pairing of sage and beige hues, this two-piece decorative book set adds warmth and understated charm to coffee tables. They are styled to look like real books to enhance your everyday displays.</p>
+            <a href="https://www.amazon.com/dp/B0CYLTY6M8?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/41PlMZ-B5+L._SL500_.jpg" alt="Kimura&#x27;s Cabin 6pcs White Hydrangea Artificial Flowers Silk Fake Hydrangeas" loading="lazy" />
+          <div>
+            <h2>7. Kimura&#x27;s Cabin 6pcs White Hydrangea Artificial Flowers Silk Fake Hydrangeas</h2>
+            <p>Each of these six artificial white hydrangeas features long stems, two lifelike leaves, and 96 delicate petals per bloom. Made of silk and plastic, they are designed to maintain a vibrant, full look over time.</p>
+            <a href="https://www.amazon.com/dp/B07QPKVC1J?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51+BLHdckLL._SL500_.jpg" alt="lovemoon 130 Pcs Mixed Eucalyptus Stem" loading="lazy" />
+          <div>
+            <h2>8. lovemoon 130 Pcs Mixed Eucalyptus Stem</h2>
+            <p>This generous 130-piece collection features faux eucalyptus stems in five distinct shapes and sizes for varied visual depth. The stems include bendable internal wire, allowing you to easily adjust and customize your arrangements.</p>
+            <a href="https://www.amazon.com/dp/B0GDTFFKYC?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+        <div class="product-item">
+          <img src="https://m.media-amazon.com/images/I/51RbLuNGlLL._SL500_.jpg" alt="Dobbyby Ceramic Flower Vase 7.6 inch Farmhouse Rustic Vase Decorative Pottery" loading="lazy" />
+          <div>
+            <h2>9. Dobbyby Ceramic Flower Vase 7.6 inch Farmhouse Rustic Vase Decorative Pottery</h2>
+            <p>Hand-painted and fired at high temperatures, this 7.6-inch ceramic vase features a rustic finish and a waterproof interior. Its versatile size makes it ideal for holding fresh florals, dried stems, or standing alone as a tabletop centerpiece.</p>
+            <a href="https://www.amazon.com/dp/B0F9SVL9X4?tag=iracema0f-20&amp;linkCode=osi&amp;th=1&amp;psc=1" target="_blank" rel="nofollow sponsored noopener" class="btn">Check on Amazon</a>
+          </div>
+        </div>
+        
+    </div>
+    
+    </div>
+  </main>
+  <footer>
+    <div class="container">
+      <p>Disclosure: As an Amazon Associate, I earn from qualifying purchases. Product availability and details are subject to change on Amazon.</p>
+      <p>&copy; Curated Home Finds</p>
+    </div>
+  </footer>
+</body>
+</html>
