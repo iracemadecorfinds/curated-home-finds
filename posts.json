@@ -1,5 +1,50 @@
 [
   {
+    "slug": "2026-12-29-6-beauty-picks-worth-a-look",
+    "title": "6 Beauty Picks Worth a Look",
+    "category": "Beauty",
+    "date": "December 29, 2026",
+    "intro": "Ready to refresh your beauty routine with some standout essentials? We've gathered six versatile beauty finds, ranging from hair-friendly satin accessories to vibrant nail sets and nourishing makeup staples. Take a peek through these picks to discover your next favorite vanity upgrade.",
+    "products": [
+      {
+        "title": "Yanibest 8 Pcs Satin Scrunchies",
+        "description": "Made with soft butter satin and gentle elasticity, these scrunchies are designed to avoid tight squeezing and headaches during extended wear. They protect your hair texture without leaving annoying dents or causing damage.",
+        "image": "https://m.media-amazon.com/images/I/51Jh1NfHzaL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0F6ST3SRG?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Beetles 36 Colors Winter Gel Polish",
+        "description": "This comprehensive 44-piece DIY manicure kit features 36 mini gel polish shades alongside four essential coats and handy prep tools. The colorful assortment covers every season with popular nudes, pinks, deep tones, and glitters.",
+        "image": "https://m.media-amazon.com/images/I/51IFn6lXIoL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0CGZBNB24?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Charlotte Tilbury Lip Cheat Long-Lasting Lip Liner",
+        "description": "Designed to flatter natural undertones, this iconic nude-pink lip liner easily creates the look of fuller, more defined lips. The waterproof, smudge-proof formula resists transfer and feathering for up to six hours of wear.",
+        "image": "https://m.media-amazon.com/images/I/21VqUd1ewPL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0DL3JFSG8?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "Kitsch Satin Scrunchies for Women",
+        "description": "Crafted from eco-friendly satin that feels softer than silk, these stylish scrunchies glide gently over hair to minimize friction and damage. Their versatile design makes them ideal for daily styling or sharing as thoughtful gifts.",
+        "image": "https://m.media-amazon.com/images/I/514IgL5YTpL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0BJS1NVKM?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "COVERGIRL Trublend Skin Enhancer Blush Balm Stick",
+        "description": "This weightless blush balm blends and builds effortlessly to deliver a natural sculpt, healthy flush, or dewy glow. Infused with jojoba oil, raspberry extract, and pomegranate extract, it also works to nourish and hydrate your skin.",
+        "image": "https://m.media-amazon.com/images/I/210SpaQB9GL._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0FN4S9W9B?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "title": "VANREESA 60 Pcs Gel Nail Polish Set",
+        "description": "Offering 55 distinct gel shades, this 60-piece collection comes complete with base, glossy, matte, glitter, and golden top coats. The broad color palette includes everything from everyday neutrals and brights to rich darks and shimmering finishes.",
+        "image": "https://m.media-amazon.com/images/I/61VRpuPU--L._SL500_.jpg",
+        "url": "https://www.amazon.com/dp/B0D2HWZT95?tag=iracema0f-20&linkCode=osi&th=1&psc=1"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-29-8-home-essentials-picks-worth-a-look",
     "title": "8 Home Essentials Picks Worth a Look",
     "category": "Home Essentials",
